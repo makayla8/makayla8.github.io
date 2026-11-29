@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>About</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navigation">
+            <a href="/index.html" class="navitem">Home</a>
+            <a href="about.html" class="navitem">About</a>
+            <a href="recs.html" class="navitem">Staff Picks</a>
+
+            <a href="contact.html" class="navitem">Contact</a>
+        </nav>
+        <p class="address">1234 Road,<br>Carrboro,<br>NC 27510</p>
+    </header>
+    <p class="info">Have questions or comments?<br>Contact us!</p>
+    <form method="POST" action="#">
+        <div class="field">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" placeholder="First Name" required>
+        </div>
+        <div class="field">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" placeholder="Last Name" required>
+        </div>
+
+        <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here!" required></textarea>
+        </div>
+
+        <button type="submit" class="button is-link">Submit</button>
+    </form>
+    <footer>
+        <p>Thank you for visiting our website!</p>
+    </footer>
+</body>
